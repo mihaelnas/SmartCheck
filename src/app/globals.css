@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 98%;
+    --foreground: 220 15% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 12%;
+
+    --primary: 211 90% 50%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 220 15% 90%;
+    --secondary-foreground: 220 15% 25%;
+
+    --muted: 220 15% 90%;
+    --muted-foreground: 220 10% 45%;
+
+    --accent: 34 90% 50%;
+    --accent-foreground: 34 90% 10%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 15% 85%;
+    --input: 220 15% 85%;
+    --ring: 211 90% 50%;
+    
+    --chart-1: 211 90% 50%;
+    --chart-2: 34 90% 50%;
+    --chart-3: 160 90% 40%;
+    --chart-4: 280 90% 60%;
+    --chart-5: 0 90% 60%;
+  }
+
+  .dark {
+    --background: 220 15% 12%;
+    --foreground: 200 15% 95%;
+
+    --card: 220 15% 17%;
+    --card-foreground: 200 15% 95%;
+
+    --popover: 220 15% 12%;
+    --popover-foreground: 200 15% 95%;
+
+    --primary: 211 90% 55%;
+    --primary-foreground: 220 15% 12%;
+
+    --secondary: 220 15% 25%;
+    --secondary-foreground: 200 15% 95%;
+
+    --muted: 220 15% 25%;
+    --muted-foreground: 200 10% 65%;
+
+    --accent: 34 90% 55%;
+    --accent-foreground: 34 90% 10%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 200 15% 95%;
+
+    --border: 220 15% 25%;
+    --input: 220 15% 25%;
+    --ring: 211 90% 55%;
+    
+    --chart-1: 211 90% 55%;
+    --chart-2: 34 90% 55%;
+    --chart-3: 160 90% 45%;
+    --chart-4: 280 90% 65%;
+    --chart-5: 0 80% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
